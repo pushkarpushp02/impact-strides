@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impact Strides | Renewable Asset Management for Solar, Wind &amp; BESS</title>
+  <meta name="description" content="Impact Strides manages solar, wind, battery storage and hybrid assets with 24/7 monitoring, performance analytics and technical &amp; commercial asset management, so every megawatt delivers.">
+  <meta name="theme-color" content="#0a2233">
+  <meta property="og:title" content="Impact Strides | Renewable Asset Management for Solar, Wind &amp; BESS">
+  <meta property="og:description" content="Impact Strides manages solar, wind, battery storage and hybrid assets with 24/7 monitoring, performance analytics and technical &amp; commercial asset management, so every megawatt delivers.">
+  <meta property="og:image" content="assets/img/wind-sunset.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Impact Strides home">
+        <img src="assets/logo-white.png" alt="Impact Strides" class="logo-img" width="289" height="52">
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="blog.html">Blogs</a></li>
+        <li><a href="contact.html" class="btn btn--primary">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero hero--app">
+      <video autoplay muted loop playsinline data-autoplay poster="assets/img/wind-sunset.jpg" aria-hidden="true">
+        <source src="assets/video/wind-farm.webm" type="video/webm">
+      </video>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow reveal">Renewable Asset Management</span>
+          <h1 class="reveal d1">Get more from every <span class="accent">megawatt</span> you own.</h1>
+          <p class="reveal d2">Impact Strides manages solar, wind and battery storage assets for owners and investors. We watch your plants 24/7, find the energy you're losing, fix it, and explain the results in plain language.</p>
+          <div class="btn-row reveal d3">
+            <a href="contact.html?type=health" class="btn btn--primary">Get a Free Plant Health Check</a>
+            <a href="#how" class="btn btn--ghost">See How It Works</a>
+          </div>
+          <div class="hero-tags reveal d3"><span>Solar</span><span>Wind</span><span>BESS</span><span>Hybrid</span><span>ESG</span></div>
+        </div>
+
+        <!-- Live dashboard mock -->
+        <div class="dash reveal d2" aria-label="Sample portfolio dashboard">
+          <div class="dash-top">
+            <div><b>Portfolio overview</b> &nbsp;<span class="live">LIVE</span></div>
+            <span class="dash-sample">Sample data</span>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><small>Generation today</small><b><span id="dash-gen">1,284.6</span></b><span class="delta">MWh</span></div>
+            <div class="kpi"><small>Availability</small><b>99.1%</b><span class="delta">▲ 0.4 pts</span></div>
+            <div class="kpi"><small>Performance ratio</small><b>81.6%</b><span class="delta">▲ 1.2 pts</span></div>
+            <div class="kpi"><small>Open alerts</small><b>3</b><span class="delta down">1 critical</span></div>
+          </div>
+          <div class="dash-chart">
+            <div class="lg"><span><i style="background:#22b573"></i>Actual</span><span><i style="background:#8aa3b0"></i>Expected</span></div>
+            <svg viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22b573" stop-opacity=".45"/><stop offset="1" stop-color="#22b573" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 105 C 60 104, 90 70, 130 40 S 190 8, 210 8 S 280 22, 320 60 S 380 104, 400 105" fill="none" stroke="#8aa3b0" stroke-width="2" stroke-dasharray="5 5"/>
+              <path d="M0 105 C 60 104, 90 74, 130 46 S 185 16, 200 26 L 214 40 L 226 18 S 280 28, 320 64 S 380 104, 400 105 L400 110 L0 110Z" fill="url(#ga)"/>
+              <path class="chart-line" d="M0 105 C 60 104, 90 74, 130 46 S 185 16, 200 26 L 214 40 L 226 18 S 280 28, 320 64 S 380 104, 400 105" fill="none" stroke="#22b573" stroke-width="2.5"/>
+              <circle cx="214" cy="40" r="5" fill="#f6a623"/>
+            </svg>
+          </div>
+          <div class="sites">
+            <div class="site"><i class="st"></i><div><strong>Solar · Site A · 150 MWp</strong><span>All systems normal</span></div><em>PR 82.1%</em></div>
+            <div class="site"><i class="st warn"></i><div><strong>Wind · Site B · 100 MW</strong><span>WTG-14 under-performing</span></div><em>Avail. 97.4%</em></div>
+            <div class="site"><i class="st"></i><div><strong>BESS · Site C · 40 MW / 80 MWh</strong><span>State of charge</span></div><em><span id="dash-soc-txt">64%</span><span class="soc"><i id="dash-soc"></i></span></em></div>
+          </div>
+          <div class="ticker"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 16px"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span id="dash-ticker">Wind WTG-14: yaw misalignment detected, est. loss 1.8 MWh/day. Work order raised.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPATIBILITY STRIP ================= -->
+    <div class="strip">
+      <div class="container">
+        <p>Technology-agnostic: we work with data from any OEM, any SCADA and any portfolio size</p>
+        <div class="compat">
+          <span>Solar inverters</span><span>Wind turbines</span><span>BESS &amp; PCS</span><span>SCADA (OPC UA · Modbus)</span><span>Weather stations</span><span>ABT / energy meters</span><span>Drones &amp; IV curves</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROBLEM ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">The Challenge</span>
+          <h2>Renewable plants lose money quietly</h2>
+          <p class="lead">A solar or wind plant rarely fails loudly. It loses a little energy every day: dusty panels, a tripped inverter, a misaligned turbine, a curtailment nobody claims. Across a portfolio and 25 years, that adds up to crores.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="pain reveal"><div class="big">🔍</div><h3>Hidden energy losses</h3><p>Small faults hide inside daily totals. Without a proper "expected vs actual" benchmark, nobody knows how much energy is missing or why.</p></div>
+          <div class="pain reveal d1"><div class="big">📊</div><h3>Too much data, too little insight</h3><p>Every turbine and inverter streams thousands of data points, yet teams still run plants from spreadsheets and separate OEM portals.</p></div>
+          <div class="pain reveal d2"><div class="big">📄</div><h3>Contracts nobody checks</h3><p>O&amp;M availability guarantees, equipment warranties and PPA terms are only worth something if someone measures them independently.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOSS WATERFALL ================= -->
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Interactive · Try it</span>
+          <h2>Where does your energy go?</h2>
+          <p class="lead">Click any bar to see what causes that loss and how we recover it. Then switch between an unmanaged plant and one managed by Impact Strides.</p>
+        </div>
+        <div class="wf-wrap reveal">
+          <div class="wf-head">
+            <div class="toggle" role="group" aria-label="Compare scenarios">
+              <button class="active" data-wf="u">Unmanaged plant</button>
+              <button data-wf="m">Managed by Impact Strides</button>
+            </div>
+            <div class="wf-result">Energy delivered: <b id="wf-actual">89.8%</b> <span style="color:var(--muted);font-weight:500">of expected</span></div>
+          </div>
+          <div class="wf" id="wf"></div>
+          <div class="wf-labels" id="wf-labels"></div>
+          <div class="wf-info"><div id="wf-info-a"></div><div id="wf-info-b"></div></div>
+          <p class="fine">Illustrative example of a typical utility-scale plant. The vertical axis starts at 80% so that small losses are visible. Actual losses vary by site, technology and climate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how" class="section section--dark" style="scroll-margin-top:60px">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">How It Works</span>
+          <h2>Data in. Decisions out.</h2>
+          <p class="lead">We connect to every device on your plants, turn raw signals into clear insight, and put experts on the job, so problems get fixed rather than just reported.</p>
+        </div>
+        <div class="diagram reveal">
+          <svg viewBox="0 0 1100 380" role="img" aria-label="Diagram: data from solar inverters, wind turbines, batteries, weather stations and meters flows into the Impact Strides platform and expert team, which produces alerts, work orders, reports, commercial tracking and ESG metrics">
+            <defs>
+              <linearGradient id="hub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22b573"/><stop offset="1" stop-color="#0e7c86"/></linearGradient>
+            </defs>
+            <g font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="600" fill="#e6f1f5">
+              <!-- inputs -->
+              <g fill="#13384f" stroke="#2a5670"><rect x="40" y="25" width="210" height="46" rx="12"/><rect x="40" y="95" width="210" height="46" rx="12"/><rect x="40" y="165" width="210" height="46" rx="12"/><rect x="40" y="235" width="210" height="46" rx="12"/><rect x="40" y="305" width="210" height="46" rx="12"/></g>
+              <text x="62" y="54">☀  Solar inverters</text><text x="62" y="124">🌬  Wind turbines</text><text x="62" y="194">🔋  BESS / PCS</text><text x="62" y="264">⛅  Weather stations</text><text x="62" y="334">⚡  Energy meters</text>
+              <!-- input flows -->
+              <g fill="none" stroke="#2fb5a5" stroke-width="2.5">
+                <path id="f1" class="flow" d="M250 48 C 340 48, 340 188, 430 188"/>
+                <path id="f2" class="flow" d="M250 118 C 340 118, 340 188, 430 188"/>
+                <path id="f3" class="flow" d="M250 188 H 430"/>
+                <path id="f4" class="flow" d="M250 258 C 340 258, 340 188, 430 188"/>
+                <path id="f5" class="flow" d="M250 328 C 340 328, 340 188, 430 188"/>
+              </g>
+              <g fill="#7ef0b5">
+                <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.6s" repeatCount="indefinite" begin=".4s"><mpath href="#f2"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2s" repeatCount="indefinite" begin=".8s"><mpath href="#f3"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" begin=".2s"><mpath href="#f4"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.8s" repeatCount="indefinite" begin="1s"><mpath href="#f5"/></animateMotion></circle>
+              </g>
+              <!-- hub -->
+              <circle cx="550" cy="188" r="128" fill="#22b573" opacity=".08" class="glow"/>
+              <rect x="430" y="98" width="240" height="180" rx="26" fill="url(#hub)"/>
+              <text x="550" y="150" text-anchor="middle" font-size="21" font-weight="800" fill="#fff">Impact Strides</text>
+              <text x="550" y="176" text-anchor="middle" font-size="15" fill="#e8fff4">Platform + Expert Team</text>
+              <g font-size="12.5" fill="#06301f" font-weight="700">
+                <rect x="452" y="196" width="94" height="28" rx="14" fill="#c9f5df"/><text x="499" y="215" text-anchor="middle">Digital twin</text>
+                <rect x="554" y="196" width="94" height="28" rx="14" fill="#c9f5df"/><text x="601" y="215" text-anchor="middle">AI alerts</text>
+                <rect x="452" y="232" width="196" height="28" rx="14" fill="#c9f5df"/><text x="550" y="251" text-anchor="middle">24/7 Remote Operations Centre</text>
+              </g>
+              <!-- output flows -->
+              <g fill="none" stroke="#f6a623" stroke-width="2.5">
+                <path id="o1" class="flow" d="M670 188 C 760 188, 760 48, 850 48"/>
+                <path id="o2" class="flow" d="M670 188 C 760 188, 760 118, 850 118"/>
+                <path id="o3" class="flow" d="M670 188 H 850"/>
+                <path id="o4" class="flow" d="M670 188 C 760 188, 760 258, 850 258"/>
+                <path id="o5" class="flow" d="M670 188 C 760 188, 760 328, 850 328"/>
+              </g>
+              <g fill="#ffd48a">
+                <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin=".3s"><mpath href="#o1"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.5s" repeatCount="indefinite" begin=".9s"><mpath href="#o2"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" begin=".6s"><mpath href="#o4"/></animateMotion></circle>
+                <circle r="5"><animateMotion dur="2.7s" repeatCount="indefinite" begin="1.2s"><mpath href="#o5"/></animateMotion></circle>
+              </g>
+              <!-- outputs -->
+              <g fill="#3a2a0c" stroke="#7a5a1c"><rect x="850" y="25" width="215" height="46" rx="12"/><rect x="850" y="95" width="215" height="46" rx="12"/><rect x="850" y="165" width="215" height="46" rx="12"/><rect x="850" y="235" width="215" height="46" rx="12"/><rect x="850" y="305" width="215" height="46" rx="12"/></g>
+              <g fill="#ffe6b8"><text x="870" y="54">🔔  Real-time alerts</text><text x="870" y="124">🛠  Work orders</text><text x="870" y="194">📈  Performance reports</text><text x="870" y="264">₹  PPA &amp; billing tracking</text><text x="870" y="334">🌱  ESG metrics</text></g>
+            </g>
+          </svg>
+        </div>
+        <div class="grid grid-4" style="margin-top:2.5rem">
+          <div class="feature reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><div><h3>1. Connect</h3><p>We plug into your existing SCADA, data loggers and meters, from any manufacturer. No rip-and-replace.</p></div></div>
+          <div class="feature reveal d1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div><h3>2. Monitor</h3><p>Our Remote Operations Centre watches every device around the clock and triages alarms within minutes.</p></div></div>
+          <div class="feature reveal d2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><div><h3>3. Analyse</h3><p>A digital twin compares expected and actual output, pinpointing every loss down to the device.</p></div></div>
+          <div class="feature reveal d3"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><div><h3>4. Act &amp; Report</h3><p>We raise work orders, hold O&amp;M partners to their contracts, and report results in plain English.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">What We Do</span>
+          <h2>Full-service asset management, in four simple verbs</h2>
+          <p class="lead">Take the full package, or just the part you need. Each service is designed to put more energy on the grid and more money in your account.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="band reveal" style="--c:var(--teal)">
+            <span class="verb">Monitor</span><h3>24/7 Remote Operations</h3>
+            <p>Eyes on every plant, every minute.</p>
+            <ul><li>Real-time monitoring of every inverter, turbine &amp; battery</li><li>Alarm triage and field-team dispatch</li><li>Grid &amp; SLDC coordination</li><li>All OEMs in one dashboard</li></ul>
+            <div class="outcome">Result: <b>faster response, less downtime</b></div>
+          </div>
+          <div class="band reveal d1" style="--c:var(--green-dark)">
+            <span class="verb">Optimise</span><h3>Technical Asset Management</h3>
+            <p>Find lost energy and win it back.</p>
+            <ul><li>Performance analytics &amp; loss root-cause</li><li>Predictive &amp; preventive maintenance</li><li>O&amp;M contractor oversight</li><li>Warranty &amp; insurance claims</li></ul>
+            <div class="outcome">Result: <b>more MWh from the same plant</b></div>
+          </div>
+          <div class="band reveal d2" style="--c:#d38a0f">
+            <span class="verb">Earn</span><h3>Commercial Asset Management</h3>
+            <p>Make sure every unit is billed and paid.</p>
+            <ul><li>PPA, billing &amp; invoice reconciliation</li><li>Forecasting &amp; scheduling to cut DSM penalties</li><li>Curtailment &amp; deemed-generation claims</li><li>BESS revenue optimisation</li></ul>
+            <div class="outcome">Result: <b>every rupee accounted for</b></div>
+          </div>
+          <div class="band reveal d3" style="--c:var(--navy)">
+            <span class="verb">Report</span><h3>ESG &amp; Investor Reporting</h3>
+            <p>Clear answers for boards, lenders and investors.</p>
+            <ul><li>Monthly plain-English performance reports</li><li>Lender &amp; investor compliance</li><li>Carbon avoided, RECs &amp; carbon credits</li><li>ESG metrics (GRI, BRSR)</li></ul>
+            <div class="outcome">Result: <b>confidence at every review</b></div>
+          </div>
+        </div>
+        <div class="center" style="margin-top:2.5rem"><a href="solutions.html" class="btn btn--outline">Explore All Services</a></div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNOLOGIES ================= -->
+    <section class="section section--tint">
+      <div class="container" data-tabs>
+        <div class="section-head center">
+          <span class="eyebrow">Technologies</span>
+          <h2>Specialists in every asset class</h2>
+        </div>
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" data-tab="t-solar">☀ Solar</button>
+          <button class="tab-btn" data-tab="t-wind">🌬 Wind</button>
+          <button class="tab-btn" data-tab="t-bess">🔋 Battery Storage</button>
+          <button class="tab-btn" data-tab="t-hybrid">⚡ Hybrid &amp; RTC</button>
+        </div>
+        <div class="tab-panel tab-split active" id="t-solar">
+          <video autoplay muted loop playsinline data-autoplay poster="assets/img/solar-aerial.jpg" aria-label="Aerial view of a solar plant"><source src="assets/video/solar-farm.webm" type="video/webm"></video>
+          <div>
+            <h3 style="font-size:1.6rem">Solar PV: utility-scale, C&amp;I and rooftop</h3>
+            <p style="color:var(--muted)">We track every string, inverter and tracker against what the sun actually delivered, then go after the biggest losses first: soiling, inverter trips, string faults, tracker errors and clipping.</p>
+            <div class="kv"><div><small>Key KPI</small><b>Performance ratio</b></div><div><small>Typical target</small><b>Soiling &amp; downtime</b></div><div><small>Inspections</small><b>Drone thermography</b></div></div>
+            <a href="solutions.html#technical" class="card-link">How we optimise solar</a>
+          </div>
+        </div>
+        <div class="tab-panel tab-split" id="t-wind">
+          <video muted loop playsinline data-autoplay poster="assets/img/wind-offshore.jpg" aria-label="Wind turbines rotating"><source src="assets/video/wind-farm.webm" type="video/webm"></video>
+          <div>
+            <h3 style="font-size:1.6rem">Wind: onshore fleets of any make</h3>
+            <p style="color:var(--muted)">We compare each turbine's power curve with its neighbours and the OEM curve to catch yaw misalignment, pitch faults, icing and gearbox trends, before they turn into long outages.</p>
+            <div class="kv"><div><small>Key KPI</small><b>Turbine availability</b></div><div><small>Typical target</small><b>Power-curve gaps</b></div><div><small>Analytics</small><b>Vibration &amp; SCADA</b></div></div>
+            <a href="solutions.html#technical" class="card-link">How we optimise wind</a>
+          </div>
+        </div>
+        <div class="tab-panel tab-split" id="t-bess">
+          <img src="assets/img/bess-turner.jpg" alt="Battery energy storage containers" loading="lazy">
+          <div>
+            <h3 style="font-size:1.6rem">Battery energy storage (BESS)</h3>
+            <p style="color:var(--muted)">Batteries earn money only when they are available and dispatched well. We track health, efficiency and warranty limits, and help you choose when to charge and discharge for the best return.</p>
+            <div class="kv"><div><small>Key KPI</small><b>State of health</b></div><div><small>Typical target</small><b>Round-trip efficiency</b></div><div><small>Commercial</small><b>Revenue per MW</b></div></div>
+            <a href="solutions.html#commercial" class="card-link">How we manage storage</a>
+          </div>
+        </div>
+        <div class="tab-panel tab-split" id="t-hybrid">
+          <img src="assets/img/hybrid.jpg" alt="Wind turbine beside solar panels" loading="lazy">
+          <div>
+            <h3 style="font-size:1.6rem">Hybrid &amp; round-the-clock (RTC) projects</h3>
+            <p style="color:var(--muted)">Wind, solar and storage behind one grid connection need one brain. We co-ordinate all three to meet peak and RTC supply commitments and to make full use of the export capacity.</p>
+            <div class="kv"><div><small>Key KPI</small><b>Combined CUF</b></div><div><small>Typical target</small><b>Supply compliance</b></div><div><small>Optimise</small><b>Grid-export use</b></div></div>
+            <a href="solutions.html" class="card-link">How we run hybrids</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CALCULATOR ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Interactive · Calculator</span>
+          <h2>What is your energy gap worth?</h2>
+          <p class="lead">Move the sliders to see how much extra revenue a small improvement in performance could unlock for your portfolio.</p>
+        </div>
+        <form class="calc reveal" id="calc" onsubmit="return false">
+          <div class="calc-in">
+            <div class="field">
+              <label>Technology</label>
+              <div class="chips">
+                <label><input type="radio" name="tech" value="0.20" checked><span>Solar (~20% CUF)</span></label>
+                <label><input type="radio" name="tech" value="0.30"><span>Wind (~30% CUF)</span></label>
+                <label><input type="radio" name="tech" value="0.40"><span>Hybrid (~40% CUF)</span></label>
+              </div>
+            </div>
+            <div class="range-row"><label for="c-mw">Portfolio capacity <output id="o-mw">100 MW</output></label><input type="range" id="c-mw" min="10" max="2000" step="10" value="100"></div>
+            <div class="range-row"><label for="c-tariff">Average tariff <output id="o-tariff">₹ 2.75/kWh</output></label><input type="range" id="c-tariff" min="2" max="7" step="0.05" value="2.75"></div>
+            <div class="range-row"><label for="c-up">Performance improvement <output id="o-up">2.0%</output></label><input type="range" id="c-up" min="0.5" max="6" step="0.5" value="2"></div>
+          </div>
+          <div class="calc-out" aria-live="polite">
+            <span class="out-label">Extra revenue unlocked</span>
+            <div class="out-big" id="r-extra">₹ 0 Cr</div>
+            <div class="out-row"><span>Annual generation</span><b id="r-gen">-</b></div>
+            <div class="out-row"><span>Current annual revenue</span><b id="r-rev">-</b></div>
+            <div class="out-row"><span>Extra revenue over 20 years</span><b id="r-life">-</b></div>
+            <div class="out-row"><span>Extra CO₂ avoided</span><b id="r-co2">-</b></div>
+            <p class="fine">Simple estimate: capacity × 8,760 h × CUF × tariff × improvement. Grid emission factor of 0.71 t CO₂/MWh. Not financial advice. Ask us for a site-specific assessment.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= COMPARISON ================= -->
+    <section class="section section--tint">
+      <div class="container" style="max-width:1000px">
+        <div class="section-head center">
+          <span class="eyebrow">Why Impact Strides</span>
+          <h2>From spreadsheets to a single source of truth</h2>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="compare">
+            <thead><tr><th></th><th>Typical approach</th><th>With Impact Strides</th></tr></thead>
+            <tbody>
+              <tr><td>Visibility</td><td>Separate OEM portals and daily Excel files</td><td>One live dashboard for every site, technology and OEM</td></tr>
+              <tr><td>Finding losses</td><td>Noticed at month-end, if at all</td><td>Expected-vs-actual benchmark flags losses the same day</td></tr>
+              <tr><td>Fault response</td><td>Depends on site staff calling it in</td><td>24/7 alarm triage, work orders and tracked repair times</td></tr>
+              <tr><td>O&amp;M contracts</td><td>Availability reported by the contractor</td><td>Independent KPI calculation and penalty/bonus tracking</td></tr>
+              <tr><td>Revenue</td><td>Curtailment and deviation penalties accepted as "normal"</td><td>Claims filed, forecasts improved, invoices reconciled</td></tr>
+              <tr><td>Reporting</td><td>Raw data dumps for investors</td><td>Plain-English monthly reports with clear actions</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BY ROLE ================= -->
+    <section class="section section--dark">
+      <div class="container" data-tabs>
+        <div class="section-head center">
+          <span class="eyebrow">Built For You</span>
+          <h2>What Impact Strides means for your role</h2>
+        </div>
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" data-tab="r-owner">Asset owners &amp; IPPs</button>
+          <button class="tab-btn" data-tab="r-investor">Investors &amp; funds</button>
+          <button class="tab-btn" data-tab="r-lender">Lenders</button>
+          <button class="tab-btn" data-tab="r-cni">C&amp;I &amp; corporates</button>
+        </div>
+        <div class="tab-panel role-grid active" id="r-owner">
+          <div class="role-box"><h3>Your challenge</h3><ul><li>A growing portfolio across states, OEMs and technologies</li><li>Lean teams firefighting daily issues</li><li>Generation below the P50 promised at financial close</li></ul></div>
+          <div class="role-box good"><h3>What you get</h3><ul><li>One team and one dashboard for the whole fleet</li><li>Losses found, prioritised by value and fixed</li><li>Higher availability and PR, and lower O&amp;M cost per MW</li></ul></div>
+        </div>
+        <div class="tab-panel role-grid" id="r-investor">
+          <div class="role-box"><h3>Your challenge</h3><ul><li>Limited visibility into how acquired assets really perform</li><li>Reports that are late, inconsistent or too technical</li><li>Pressure to prove ESG impact</li></ul></div>
+          <div class="role-box good"><h3>What you get</h3><ul><li>Independent, investor-grade performance data</li><li>Monthly reports your board can read in five minutes</li><li>Clear carbon and ESG metrics for every asset</li></ul></div>
+        </div>
+        <div class="tab-panel role-grid" id="r-lender">
+          <div class="role-box"><h3>Your challenge</h3><ul><li>Monitoring covenant compliance across many SPVs</li><li>Relying on borrower-provided numbers</li><li>Spotting early warning signs before DSCR slips</li></ul></div>
+          <div class="role-box good"><h3>What you get</h3><ul><li>Independent verification of generation and availability</li><li>Early alerts on under-performance</li><li>Standardised, auditable reporting packs</li></ul></div>
+        </div>
+        <div class="tab-panel role-grid" id="r-cni">
+          <div class="role-box"><h3>Your challenge</h3><ul><li>Captive or open-access plants managed as a side job</li><li>Savings on power bills lower than promised</li><li>Net-zero targets to report on</li></ul></div>
+          <div class="role-box good"><h3>What you get</h3><ul><li>Plants run by specialists, without adding headcount</li><li>Verified savings and energy-bill reconciliation</li><li>Ready-made data for sustainability and BRSR reports</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSIGHTS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap">
+          <div><span class="eyebrow">Insights</span><h2 style="margin:0">Asset management, explained</h2></div>
+          <a href="blog.html" class="btn btn--outline">View All Articles</a>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="card-media"><img src="assets/img/solar-field.jpg" alt="Solar plant" loading="lazy"><span class="tag">Solar</span></div>
+            <div class="card-body"><div class="post-meta"><span>Solar</span><span>5 min read</span></div><h3>Performance ratio explained: the one number every solar owner should track</h3><p>What PR really measures, why it beats "total generation", and what a good number looks like.</p><a href="blog.html#post-pr" class="card-link">Read article</a></div>
+          </article>
+          <article class="card reveal d1">
+            <div class="card-media"><img src="assets/img/wind-sunset.jpg" alt="Wind turbines at sunset" loading="lazy"><span class="tag">Wind</span></div>
+            <div class="card-body"><div class="post-meta"><span>Wind</span><span>6 min read</span></div><h3>Spotting under-performing wind turbines before they cost you</h3><p>How power-curve analytics catch yaw, pitch and sensor problems that never trigger an alarm.</p><a href="blog.html#post-wind" class="card-link">Read article</a></div>
+          </article>
+          <article class="card reveal d2">
+            <div class="card-media"><img src="assets/img/bess-turner.jpg" alt="Battery storage containers" loading="lazy"><span class="tag">BESS</span></div>
+            <div class="card-body"><div class="post-meta"><span>Storage</span><span>6 min read</span></div><h3>Managing batteries for the long run: health, efficiency and warranties</h3><p>The four numbers that decide whether your BESS earns what the business case promised.</p><a href="blog.html#post-bess" class="card-link">Read article</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Find out what your plants are really losing</h2>
+            <p>Share a few months of generation data and we'll send back a free plant health check: your top losses, what they cost and how to fix them.</p>
+          </div>
+          <a href="contact.html?type=health" class="btn btn--primary">Get My Free Health Check</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><img src="assets/logo-white.png" alt="Impact Strides" class="logo-img" width="289" height="52"></a>
+          <p style="margin-top:1rem">Renewable asset management for solar, wind, battery storage and hybrid portfolios, from the control room to the boardroom.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3H21l-7.2 8.2L22 21h-6.6l-5.2-6.8L4.3 21H1l7.7-8.8L1 3h6.8l4.7 6.2zm-1.2 16h1.8L7.1 4.9H5.2z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="about.html">About Us</a></li><li><a href="solutions.html">Solutions</a></li><li><a href="blog.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul><li><a href="solutions.html#monitor">24/7 Remote Monitoring</a></li><li><a href="solutions.html#technical">Technical Asset Mgmt</a></li><li><a href="solutions.html#commercial">Commercial Asset Mgmt</a></li><li><a href="solutions.html#reporting">ESG &amp; Reporting</a></li><li><a href="solutions.html#advisory">Advisory</a></li></ul>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <ul>
+            <li><a href="mailto:pushkar@impactstrides.com">pushkar@impactstrides.com</a></li>
+            <li><a href="tel:+919999028398">+91 99990 28398</a></li>
+            <li>Gurgaon, Haryana, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Impact Strides. All rights reserved.</span>
+        <span><a href="credits.html">Image &amp; video credits</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
