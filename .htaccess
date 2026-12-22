@@ -1,0 +1,4 @@
+ErrorDocument 404 /404.html
+
+# Keep guides and scripts off the public site
+RedirectMatch 404 \.(md|sh)$

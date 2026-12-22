@@ -2,6 +2,20 @@
 
 Checked against Hostinger's help articles on 22 December 2026. Items marked **(check)** were not confirmed there. These steps have not been run on a live account.
 
+## Quick start: interactive script
+
+From the repository folder on macOS or Linux:
+
+```bash
+bash deploy.sh
+```
+
+It asks for what it needs at each step, then tests the live site. You still do the hPanel clicks yourself. It never asks for or stores your password; with the SSH option, `ssh` prompts for it. To repeat only the tests:
+
+```bash
+bash deploy.sh verify
+```
+
 ## Best way: Git deployment from GitHub
 
 Hostinger pulls the site from GitHub into `public_html` and redeploys on every push. There is no manual uploading.
@@ -59,16 +73,7 @@ If it does not appear: **Websites → Manage site → Security → SSL → Insta
 
 ## Step 5: 404 page and hidden files
 
-Add a file named `.htaccess` **to the GitHub repository**, not through File Manager, because a deployment deletes files that are not in the repository:
-
-```apache
-ErrorDocument 404 /404.html
-
-# Keep the guide files off the public site
-RedirectMatch 404 \.md$
-```
-
-Both lines are standard Apache settings **(check on your plan)**.
+The `.htaccess` file in the repository shows `404.html` for missing pages and hides the guides and scripts. It is deployed with the site, so do not edit it in File Manager. Its behaviour on your plan is untested **(check)**.
 
 ## Step 6: Test
 
