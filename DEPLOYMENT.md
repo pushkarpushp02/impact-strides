@@ -154,7 +154,7 @@ ErrorDocument 404 /404.html
 
 Alternatively, hPanel has an **Error Pages** screen under the website's dashboard where you can paste the page's HTML.
 
-**Update:** upload changed files again, or set up hPanel's Git deployment **(check)**.
+**Update:** upload changed files again, or use Git deployment so pushes redeploy automatically. Git deployment deletes files that are not in the repository, so commit `.htaccess` to the repository. See [deployment_histnger.md](deployment_histnger.md).
 
 ## Option 6: AWS Amplify Hosting
 
