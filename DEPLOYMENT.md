@@ -152,6 +152,8 @@ The domain being registered or parked at Hostinger does not by itself include ho
 ErrorDocument 404 /404.html
 ```
 
+Alternatively, hPanel has an **Error Pages** screen under the website's dashboard where you can paste the page's HTML.
+
 **Update:** upload changed files again, or set up hPanel's Git deployment **(check)**.
 
 ## Option 6: AWS Amplify Hosting
